@@ -826,6 +826,9 @@ p {
   transition: all var(--transition-base);
   position: relative;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .service-card::before {
@@ -892,6 +895,7 @@ p {
 
 .service-card .btn-sm {
   font-size: 0.82rem;
+  margin-top: auto;
 }
 
 /* --- Pricing Section --- */
@@ -910,6 +914,8 @@ p {
   text-align: center;
   transition: all var(--transition-base);
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 
 .pricing-card:hover {
@@ -2090,4 +2096,8 @@ p {
   .pricing-card .price {
     font-size: 1.5rem;
   }
+}
+
+.pricing-card .btn {
+  margin-top: auto;
 }
