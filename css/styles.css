@@ -1165,6 +1165,7 @@ p {
   display: flex;
   gap: 1rem;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
   position: relative;
 }
@@ -2100,4 +2101,12 @@ p {
 
 .pricing-card .btn {
   margin-top: auto;
+}
+
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
 }
